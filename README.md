@@ -63,7 +63,6 @@ Nhom14-PythonNC/
 │
 ├── main.py                          # Điểm khởi chạy ứng dụng (kết nối DB, khôi phục phiên, đăng nhập -> giao diện chính)
 ├── config.py                        # Cấu hình chung (SQL Server, đường dẫn, kích thước cửa sổ, bảng màu, font, menu)
-├── dev_reload.py                    # Công cụ tự động khởi động lại ứng dụng khi chỉnh sửa mã nguồn .py
 ├── requirements.txt                 # Danh sách thư viện Python bên thứ ba
 ├── README.md                        # Tài liệu giới thiệu và hướng dẫn dự án
 │
